@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+venv2/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment - NEVER commit real credentials
+.env
+.env.local
+backend/.env
+backend/.env.local
+frontend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results & runtime data
+backend/results/*.json
+!backend/results/.gitkeep
+backend/cloned_repos/
+
+# Logs
+*.log
+frontend_dev.log
